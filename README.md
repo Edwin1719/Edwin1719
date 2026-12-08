@@ -45,16 +45,9 @@
 
 👉 More projects in my [Notion portfolio](https://distinct-buzzard-43f.notion.site/Project-Portfolio-25bcb76c3d584d2c9045ed7e070b9d08)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Edwin1719&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edwin1719&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 🤝 Let's Connect
 
-Have a data project for the industrial sector, or want to collaborate? Reach out on [LinkedIn](https://www.linkedin.com/in/[YOUR-LINKEDIN-USERNAME]) or at [YOUR-EMAIL].
+Have a data project for the industrial sector, or want to collaborate? Reach out on [LinkedIn](https://www.linkedin.com/in/[https://www.linkedin.com/in/edwinquintero0329]) or at [databiq29@gmaill.com].
 
 <p align="center">
   🇪🇸 <a href="README.es.md">Leer en español</a>
