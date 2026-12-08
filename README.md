@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/banner.svg" alt="Edwin - Industrial Engineer, Big Data and BI Specialist" width="100%">
+  <img src="banner.svg" alt="Edwin - Industrial Engineer, Big Data and BI Specialist" width="100%">
 </p>
 
 ---
