@@ -37,11 +37,11 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [**Project name 1**](https://github.com/Edwin1719/atlas-local-voice) | A local voice assistant that listens, responds, and searches the internet when needed (e.g. "Reduced X% of ...") | Python · Ollama . flet |
-| [**Project name 2**](https://github.com/Edwin1719/Motor_DATABiQ) | Turn PDFs, photos, audio, and video into a searchable memory. Respond with citations, or don’t respond at all | Chroma · Embeddings · rag |
-| [**Project name 3**](https://github.com/Edwin1719/WiSeo) | Web research, structured SEO data, and AI reasoning—all in a single agent | OpenSeo . Wigolo . Openai |
-| [**Project name 4**](https://github.com/Edwin1719/SQL_Talk) | Connect SQL Server databases to the OpenAI API and ask questions in natural language to get precise answers about your data | Openai . alchemy . SQL |
-| [**Project name 5**](https://github.com/Edwin1719/ScrapeCart-AI) | Artificial intelligence-based data extraction tool designed for e-commerce | Pandas . Streamlit . Openai   |
+| [**Project 1**](https://github.com/Edwin1719/atlas-local-voice) | A local voice assistant that listens, responds, and searches the internet when needed (e.g. "Reduced X% of ...") | Python · Ollama . flet |
+| [**Project 2**](https://github.com/Edwin1719/Motor_DATABiQ) | Turn PDFs, photos, audio, and video into a searchable memory. Respond with citations, or don’t respond at all | Chroma · Embeddings · rag |
+| [**Project 3**](https://github.com/Edwin1719/WiSeo) | Web research, structured SEO data, and AI reasoning—all in a single agent | OpenSeo . Wigolo . Openai |
+| [**Project 4**](https://github.com/Edwin1719/SQL_Talk) | Connect SQL Server databases to the OpenAI API and ask questions in natural language to get precise answers about your data | Openai . alchemy . SQL |
+| [**Project 5**](https://github.com/Edwin1719/ScrapeCart-AI) | Artificial intelligence-based data extraction tool designed for e-commerce | Pandas . Streamlit . Openai   |
 
 👉 More projects in my [Notion portfolio](https://distinct-buzzard-43f.notion.site/Project-Portfolio-25bcb76c3d584d2c9045ed7e070b9d08)
 
