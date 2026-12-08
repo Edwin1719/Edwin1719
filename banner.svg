@@ -1,0 +1,57 @@
+<svg width="800" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Edwin - Industrial Engineer, Big Data and BI Specialist">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#bc8cff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="200" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="798" height="198" rx="13" fill="none" stroke="#30363d"/>
+
+  <!-- Nombre -->
+  <text x="40" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="url(#g)">Edwin</text>
+
+  <!-- Frases rotativas -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#c9d1d9">
+    <text x="40" y="128" opacity="0">Industrial Engineer
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.07;0.28;0.33;1" dur="9s" begin="0s" repeatCount="indefinite"/>
+    </text>
+    <text x="40" y="128" opacity="0">Big Data &amp; BI Specialist
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.07;0.28;0.33;1" dur="9s" begin="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="40" y="128" opacity="0">Turning data into decisions
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.07;0.28;0.33;1" dur="9s" begin="6s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Cursor parpadeante -->
+  <rect x="40" y="145" width="12" height="3" fill="#58a6ff">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Gráfico de barras animado -->
+  <g fill="url(#g)">
+    <rect x="540" y="140" width="28" height="30" rx="4">
+      <animate attributeName="height" values="30;90;30" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="140;80;140" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="585" y="120" width="28" height="50" rx="4">
+      <animate attributeName="height" values="50;110;50" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="120;60;120" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="630" y="100" width="28" height="70" rx="4">
+      <animate attributeName="height" values="70;40;70" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="100;130;100" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="675" y="110" width="28" height="60" rx="4">
+      <animate attributeName="height" values="60;120;60" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="110;50;110" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="720" y="90" width="28" height="80" rx="4">
+      <animate attributeName="height" values="80;50;80" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="90;120;90" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <line x1="530" y1="170" x2="760" y2="170" stroke="#30363d" stroke-width="2"/>
+</svg>
